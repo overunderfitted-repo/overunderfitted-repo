@@ -1,16 +1,24 @@
-## Hi there 👋
+# 📉 Overunderfitted
 
-<!--
-**overunderfitted-repo/overunderfitted-repo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **Data Science & AI by Michiel Rondelez. Finding the perfect sweet spot between bias and variance—from neural networks to autonomous robotics.**
 
-Here are some ideas to get you started:
+---
+
+### 📡 System Overview
+
+```text
+ 🧭 [Intelligence] ──► 🧠 Data Science, Machine Learning & AI
+ 💻 [Software] ──────► ⚙️ Fun projects
+ 🔌 [Hardware] ──────► ⚡ Electronics, Robotics & Embedded Systems
+ 🎯 [Objective] ─────► ⚖️ Optimizing the boundary between Bias and Variance
 
 - 🔭 I’m currently working on ...
+
 - 🌱 I’m currently learning ...
+
 - 👯 I’m looking to collaborate on ...
+
 - 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
+
 - 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
